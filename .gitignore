@@ -1,0 +1,16 @@
+# OS
+.DS_Store
+Thumbs.db
+
+# Python caches
+__pycache__/
+*.pyc
+
+# Archives & logs
+*.zip
+*.tar.gz
+*.log
+
+# Keys / Secrets (do not commit real ones)
+*.pem
+.env
